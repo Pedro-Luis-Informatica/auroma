@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUROMA — Esencia Pura en Cada Llama</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel:wght@400;500;600&family=Lato:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/index.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="nav-logo">AUROMA</div>
+      <ul class="nav-links">
+        <li><a href="#historia">Nosotros</a></li>
+        <li><a href="#colecciones">Colecciones</a></li>
+        <li><a href="#productos">Tienda</a></li>
+        <li><a href="#ritual">Ritual</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#productos" class="nav-cta"><span>Comprar Ahora</span></a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div
+        class="hero-bg"
+        style="
+          background-image: url(&quot;assets/img/panel.jpg&quot;);
+          background-size: cover;
+          background-position: center;
+          opacity: 0.18;
+        "
+      ></div>
+      <div class="hero-content">
+        <!-- Flame SVG -->
+        <svg
+          class="flame-deco"
+          viewBox="0 0 60 80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M30 75 C30 75 10 60 10 42 C10 28 20 20 25 15 C25 25 28 28 30 28 C32 28 35 22 32 10 C38 18 50 28 50 42 C50 60 30 75 30 75Z"
+            fill="#b8864e"
+            opacity="0.7"
+            class="flicker-anim"
+          />
+          <path
+            d="M30 72 C30 72 18 58 18 44 C18 35 24 29 27 25 C27 31 29 33 30 33 C31 33 33 29 31 21 C35 28 42 36 42 44 C42 58 30 72 30 72Z"
+            fill="#d4a96a"
+            opacity="0.5"
+            class="flicker-anim"
+            style="animation-delay: 0.4s"
+          />
+        </svg>
+
+        <p class="hero-eyebrow">República Dominicana · Velas Artesanales</p>
+        <h1 class="hero-title">AUROMA</h1>
+        <p class="hero-tagline">Esencia Pura en Cada Llama</p>
+        <div class="hero-actions">
+          <a href="#productos" class="btn-primary"
+            ><span>Explorar Colección</span></a
+          >
+          <a href="#historia" class="btn-secondary">Nuestra Historia</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">Descubrir</span>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section id="historia" style="padding: 8rem 4rem">
+      <div class="story">
+        <div class="story-visual reveal">
+          <div class="story-rect story-rect-1"></div>
+          <div class="story-rect story-rect-2"></div>
+          <div class="story-center-icon">
+            <img
+              src="assets/img/composition-beautiful-vintage-candlesticks-with-burning-candles.jpg"
+              alt="Velas artesanales Auroma"
+              style="
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+              "
+            />
+          </div>
+        </div>
+
+        <div class="story-text reveal reveal-delay-1">
+          <p class="section-label">Nuestra Historia</p>
+          <h2 class="section-title">
+            Nacidas del <em>alma</em>, encendidas con propósito
+          </h2>
+          <p>
+            Auroma nació de una pasión por los aromas que despiertan emociones y
+            transforman los espacios. Cada vela es elaborada a mano con
+            ingredientes naturales de la más alta calidad, cuidando cada detalle
+            desde la elección de las fragancias hasta el último acabado.
+          </p>
+          <blockquote class="story-quote">
+            "Cada llama es una invitación a detenerse, respirar y reconectar con
+            lo que realmente importa."
+          </blockquote>
+          <p>
+            Creemos que un espacio bien aromatizado es un espacio vivo. Por eso
+            diseñamos colecciones que no solo perfuman, sino que cuentan
+            historias, evocan lugares y crean rituales.
+          </p>
+          <a
+            href="#colecciones"
+            class="btn-secondary"
+            style="display: inline-block; margin-top: 1.5rem"
+            >Ver Colecciones →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- COLECCIONES -->
+    <section id="colecciones" class="collections">
+      <div class="collections-header reveal">
+        <div>
+          <p class="section-label" style="color: rgba(184, 134, 78, 0.7)">
+            Lo que creamos
+          </p>
+          <h2 class="section-title">Nuestras <em>Colecciones</em></h2>
+        </div>
+        <a
+          href="#productos"
+          class="btn-secondary"
+          style="
+            color: var(--gold-light);
+            border-color: rgba(184, 134, 78, 0.4);
+          "
+          >Ver Todo →</a
+        >
+      </div>
+
+      <div class="collections-grid">
+        <div class="collection-card reveal">
+          <div class="card-number">01</div>
+          <svg class="card-icon" viewBox="0 0 40 50" fill="none">
+            <rect
+              x="12"
+              y="32"
+              width="16"
+              height="16"
+              rx="2"
+              fill="#b8864e"
+              opacity="0.3"
+              stroke="#b8864e"
+              stroke-width="1"
+            />
+            <line
+              x1="20"
+              y1="32"
+              x2="20"
+              y2="26"
+              stroke="#d4a96a"
+              stroke-width="1.2"
+            />
+            <path
+              d="M20 25 C20 25 14 20 14 15 C14 11 17 9 19 7 C19 11 20 12 20 12 C20 12 21 10 20 6 C23 9 26 12 26 15 C26 20 20 25 20 25Z"
+              fill="#b8864e"
+              opacity="0.7"
+            />
+          </svg>
+          <h3 class="card-name">Serenidad</h3>
+          <p class="card-desc">
+            Aromas cálidos y envolventes para crear momentos de paz y
+            tranquilidad. Perfectas para el hogar.
+          </p>
+          <div class="card-tags">
+            <span class="tag">Lavanda</span>
+            <span class="tag">Vainilla</span>
+            <span class="tag">Sándalo</span>
+          </div>
+        </div>
+
+        <div class="collection-card reveal reveal-delay-1">
+          <div class="card-number">02</div>
+          <svg class="card-icon" viewBox="0 0 40 50" fill="none">
+            <rect
+              x="12"
+              y="32"
+              width="16"
+              height="16"
+              rx="2"
+              fill="#b8864e"
+              opacity="0.3"
+              stroke="#b8864e"
+              stroke-width="1"
+            />
+            <line
+              x1="20"
+              y1="32"
+              x2="20"
+              y2="26"
+              stroke="#d4a96a"
+              stroke-width="1.2"
+            />
+            <path
+              d="M20 25 C20 25 14 20 14 15 C14 11 17 9 19 7 C19 11 20 12 20 12 C20 12 21 10 20 6 C23 9 26 12 26 15 C26 20 20 25 20 25Z"
+              fill="#d4a96a"
+              opacity="0.7"
+            />
+            <circle
+              cx="20"
+              cy="16"
+              r="8"
+              stroke="#b8864e"
+              stroke-width="0.8"
+              opacity="0.4"
+            />
+          </svg>
+          <h3 class="card-name">Botánica</h3>
+          <p class="card-desc">
+            Fragancias inspiradas en la naturaleza: flores, hierbas frescas y
+            esencias puras de jardín.
+          </p>
+          <div class="card-tags">
+            <span class="tag">Rosa</span>
+            <span class="tag">Jazmine</span>
+            <span class="tag">Eucalipto</span>
+          </div>
+        </div>
+
+        <div class="collection-card reveal reveal-delay-2">
+          <div class="card-number">03</div>
+          <svg class="card-icon" viewBox="0 0 40 50" fill="none">
+            <rect
+              x="12"
+              y="32"
+              width="16"
+              height="16"
+              rx="2"
+              fill="#b8864e"
+              opacity="0.3"
+              stroke="#b8864e"
+              stroke-width="1"
+            />
+            <line
+              x1="20"
+              y1="32"
+              x2="20"
+              y2="26"
+              stroke="#d4a96a"
+              stroke-width="1.2"
+            />
+            <path
+              d="M20 25 C20 25 14 20 14 15 C14 11 17 9 19 7 C19 11 20 12 20 12 C20 12 21 10 20 6 C23 9 26 12 26 15 C26 20 20 25 20 25Z"
+              fill="#b8864e"
+              opacity="0.9"
+            />
+            <path
+              d="M14 20 Q10 14 14 10"
+              stroke="#b8864e"
+              stroke-width="0.8"
+              fill="none"
+              opacity="0.5"
+            />
+            <path
+              d="M26 20 Q30 14 26 10"
+              stroke="#b8864e"
+              stroke-width="0.8"
+              fill="none"
+              opacity="0.5"
+            />
+          </svg>
+          <h3 class="card-name">Noche Dorada</h3>
+          <p class="card-desc">
+            Colección premium con notas orientales intensas. Diseñada para
+            ocasiones especiales y regalos.
+          </p>
+          <div class="card-tags">
+            <span class="tag">Oud</span>
+            <span class="tag">Ámbar</span>
+            <span class="tag">Pachulí</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section
+      id="productos"
+      style="padding: 8rem 4rem; background: var(--warm-white)"
+    >
+      <div class="products-section">
+        <div class="products-header reveal">
+          <div>
+            <p class="section-label">Tienda</p>
+            <h2 class="section-title">Velas <em>Destacadas</em></h2>
+          </div>
+          <a href="#contacto" class="btn-primary" style="align-self: flex-end"
+            ><span>Ver Catálogo Completo</span></a
+          >
+        </div>
+
+        <div class="products-grid">
+          <!-- Producto 1 -->
+          <div class="product-card reveal">
+            <div class="product-img">
+              <span class="product-badge">Nuevo</span>
+              <img
+                src="assets/img/candle-cinnamon-sticks-lavender-closeup.jpg"
+                alt="Vela Serenidad"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <h4 class="product-name">Vela Serenidad</h4>
+            <p class="product-scent">Lavanda & Vainilla · 200g</p>
+            <p class="product-price">RD$ 250</p>
+          </div>
+
+          <!-- Producto 2 -->
+          <div class="product-card reveal reveal-delay-1">
+            <div class="product-img">
+              <img
+                src="assets/img/candle-blanket-with-red-roses-home-ritual-cozy-romance.jpg"
+                alt="Rosa Botánica"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <h4 class="product-name">Rosa Botánica</h4>
+            <p class="product-scent">Rosa & Jazmín · 250g</p>
+            <p class="product-price">RD$ 250</p>
+          </div>
+
+          <!-- Producto 3 -->
+          <div class="product-card reveal reveal-delay-2">
+            <div class="product-img">
+              <span class="product-badge" style="background: var(--charcoal)"
+                >Premium</span
+              >
+              <img
+                src="assets/img/candles-decorated-with-cotton-twig-lighting-equipments-marble-surface.jpg"
+                alt="Noche Dorada"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <h4 class="product-name">Noche Dorada</h4>
+            <p class="product-scent">Oud & Ámbar · 300g</p>
+            <p class="product-price">RD$ 250</p>
+          </div>
+
+          <!-- Producto 4 -->
+          <div class="product-card reveal reveal-delay-3">
+            <div class="product-img">
+              <span class="product-badge" style="background: var(--gold)"
+                >Favorita</span
+              >
+              <img
+                src="assets/img/large-burning-candle-blurred-background.jpg"
+                alt="Brisa Eucalipto"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <h4 class="product-name">Brisa Eucalipto</h4>
+            <p class="product-scent">Eucalipto & Menta · 180g</p>
+            <p class="product-price">RD$ 300</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RITUAL -->
+    <section id="ritual" class="ritual">
+      <div class="ritual-inner">
+        <p class="section-label reveal">La Experiencia</p>
+        <div class="divider reveal"></div>
+        <h2 class="section-title reveal">El <em>ritual</em> Auroma</h2>
+        <p
+          class="reveal"
+          style="
+            color: var(--smoke);
+            font-size: 1rem;
+            line-height: 1.9;
+            max-width: 560px;
+            margin: 0 auto;
+          "
+        >
+          Cada vela Auroma está diseñada para vivirse, no solo encenderse. Sigue
+          estos pasos para una experiencia completa.
+        </p>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-num">01</div>
+            <h3>Prepara el Espacio</h3>
+            <p>
+              Elige un lugar tranquilo, ventilado y seguro. La primera impresión
+              del aroma define toda la experiencia.
+            </p>
+          </div>
+          <div class="step reveal reveal-delay-1">
+            <div class="step-num">02</div>
+            <h3>Enciende con Intención</h3>
+            <p>
+              Recorta el pabilo a 5mm antes de encender. Deja que la vela arda
+              hasta que se forme un charco completo de cera.
+            </p>
+          </div>
+          <div class="step reveal reveal-delay-2">
+            <div class="step-num">03</div>
+            <h3>Vive el Momento</h3>
+            <p>
+              Cierra los ojos, respira profundo y deja que el aroma te
+              transporte. Cada fragancia cuenta una historia única.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section style="padding: 8rem 4rem; background: var(--cream)">
+      <div class="testimonials">
+        <p class="section-label reveal">Lo que dicen</p>
+        <h2 class="section-title reveal">Clientes que <em>aman</em> Auroma</h2>
+
+        <div class="testimonials-grid">
+          <div class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+              La vela de lavanda transformó mi dormitorio por completo. El aroma
+              es sutil, profundo y dura mucho más que otras marcas que he
+              probado.
+            </p>
+            <p class="testimonial-author">— María G., Santo Domingo</p>
+          </div>
+          <div class="testimonial reveal reveal-delay-1">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+              Compré un set como regalo y mi familia quedó encantada. El empaque
+              es hermoso y las fragancias son increíblemente auténticas.
+            </p>
+            <p class="testimonial-author">— Carlos M., Santiago</p>
+          </div>
+          <div class="testimonial reveal reveal-delay-2">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+              Noche Dorada es mi favorita. Cada vez que la enciendo siento que
+              estoy en un spa de lujo. Definitivamente mi marca de velas de
+              cabecera.
+            </p>
+            <p class="testimonial-author">— Sofía R., Punta Cana</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" id="contacto">
+      <p class="section-label">Empieza tu ritual</p>
+      <h2 class="section-title" style="margin-bottom: 1rem">
+        ¿Lista para transformar<br />tu <em>espacio</em>?
+      </h2>
+      <p>
+        Descubre la colección completa o escríbenos para pedidos personalizados,
+        regalos corporativos y envíos a toda la República Dominicana.
+      </p>
+      <div
+        style="
+          display: flex;
+          gap: 1rem;
+          justify-content: center;
+          flex-wrap: wrap;
+        "
+      >
+        <a href="https://wa.me/1809XXXXXXX" class="btn-light" target="_blank"
+          >WhatsApp →</a
+        >
+        <a
+          href="mailto:hola@auroma.do"
+          class="btn-secondary"
+          style="
+            color: var(--cream);
+            border-color: rgba(245, 240, 232, 0.3);
+            padding: 1rem 2.8rem;
+          "
+          >Enviar Email</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-brand-name">AUROMA</p>
+          <p>
+            Velas artesanales elaboradas con amor y esencias naturales de alta
+            calidad. Iluminando hogares en toda la República Dominicana.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link">ig</a>
+            <a href="#" class="social-link">fb</a>
+            <a href="#" class="social-link">tt</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Colecciones</h4>
+          <ul>
+            <li><a href="#">Serenidad</a></li>
+            <li><a href="#">Botánica</a></li>
+            <li><a href="#">Noche Dorada</a></li>
+            <li><a href="#">Edición Especial</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="#">Nuestra Historia</a></li>
+            <li><a href="#">Ingredientes</a></li>
+            <li><a href="#">Cuidado de Velas</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="#">WhatsApp</a></li>
+            <li><a href="#">hola@auroma.do</a></li>
+            <li><a href="#">Preguntas Frecuentes</a></li>
+            <li><a href="#">Política de Envíos</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span
+          >© 2025 <span class="gold">AUROMA</span>. Todos los derechos
+          reservados.</span
+        >
+        <span
+          >Hecho con <span class="gold">♥</span> en República Dominicana</span
+        >
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
