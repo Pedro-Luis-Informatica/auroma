@@ -942,3 +942,152 @@ footer {
   margin: 0 auto 1.5rem;
   opacity: 0.6;
 }
+
+/* ── RESPONSIVE RULES ── */
+/* Make layout adapt across devices: desktop → tablet → mobile */
+@media (max-width: 1024px) {
+  nav {
+    padding: 1rem 2rem;
+  }
+
+  section {
+    padding: 6rem 2rem;
+  }
+
+  .collections-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story {
+    gap: 3rem;
+    max-width: 1000px;
+  }
+
+  .story-visual {
+    height: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 0.8rem 1rem;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-cta {
+    padding: 0.5rem 1rem;
+    font-size: 0.65rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem;
+    min-height: 60vh;
+  }
+
+  .hero-content {
+    max-width: 95%;
+    padding: 0 1rem;
+  }
+
+  section {
+    padding: 4rem 1.25rem;
+  }
+
+  .story {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .story-visual {
+    height: 320px;
+  }
+
+  .collections-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .products-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 0.6rem 0.75rem;
+  }
+
+  .nav-logo {
+    font-size: 1.1rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.2rem, 12vw, 4rem);
+  }
+
+  .hero-tagline {
+    font-size: 0.95rem;
+  }
+
+  .hero-actions {
+    gap: 0.8rem;
+    flex-direction: column;
+  }
+
+  section {
+    padding: 3rem 0.9rem;
+  }
+
+  .product-img {
+    aspect-ratio: 4/3;
+  }
+
+  .collections-grid,
+  .products-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flame-deco {
+    width: 44px;
+    height: 60px;
+  }
+
+  .hero-scroll {
+    bottom: 1.2rem;
+  }
+}
